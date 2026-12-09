@@ -1,8 +1,8 @@
 # GEARWORKS — a clockwork foundry pinball
 
-[![make.fun](https://make.fun/api/competitions/best-pinball-game-20261208-1600/badge)](https://make.fun/bounty/best-pinball-game-20261208-1600)
-[![entry](https://make.fun/api/competitions/best-pinball-game-20261208-1600/entry/Abkhas/badge)](https://make.fun/bounty/best-pinball-game-20261208-1600)
-[![kit](https://make.fun/api/competitions/best-pinball-game-20261208-1600/kit/badge)](https://make.fun/bounty/best-pinball-game-20261208-1600)
+[![make.fun](https://make.fun/badge/competition/best-pinball-game-20261208-1600)](https://make.fun/c/best-pinball-game-20261208-1600)
+[![make.fun](https://make.fun/badge/entry/best-pinball-game-20261208-1600)](https://make.fun/c/best-pinball-game-20261208-1600)
+[![make.fun](https://make.fun/badge/round/best-pinball-game-20261208-1600)](https://make.fun/c/best-pinball-game-20261208-1600)
 
 A clockwork foundry at full steam. Light the five workshops of the foundry
 tour, bank cogs in the four gear banks, build steam pressure until the table
